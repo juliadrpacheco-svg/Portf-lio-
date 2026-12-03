@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Julia Duarte · engenheira que constrói com IA</title>
-<meta name="description" content="Portfólio da Julia Duarte: engenharia de automação, estratégia e muita IA. Agentes, machine learning, automações e vibe coding.">
-<meta property="og:title" content="Julia Duarte · engenheira que constrói com IA">
-<meta property="og:description" content="Clica numa caixa. A garra busca o projeto pra você.">
+<title>Julia Duarte · do problema de negócio à ferramenta rodando</title>
+<meta name="description" content="Portfólio da Julia Duarte. Agentes, machine learning, automações e vibe coding aplicados a problemas reais de negócio.">
+<meta property="og:title" content="Julia Duarte · do problema de negócio à ferramenta rodando">
+<meta property="og:description" content="Três problemas reais, três soluções rodando. Clica, joga e testa.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='8' y='22' width='84' height='62' rx='8' fill='%23FF4A36'/><rect x='8' y='22' width='84' height='14' fill='%23D2321F'/><rect x='46' y='4' width='8' height='20' fill='%230D0E1A'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -405,6 +405,43 @@ footer b{color:var(--paper)}
 .term form span{color:#7CF2B5}
 .term input{flex:1;background:transparent;border:0;outline:0;color:#fff;font:inherit}
 
+/* ---------- candidatura / ifood ---------- */
+.badge{display:inline-block;font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.04em;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.55);padding:6px 13px;border-radius:999px;margin-bottom:16px}
+#ifood{background:var(--cream)}
+.mid{font-size:clamp(30px,4vw,52px);line-height:1;letter-spacing:-.035em;font-weight:800;margin:12px 0 0}
+.fit{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
+@media(max-width:1000px){.fit{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.fit{grid-template-columns:1fr}}
+.fit>div{border:2.5px solid var(--ink);border-radius:18px;padding:18px;background:#fff;display:flex;flex-direction:column;gap:10px}
+.fit small{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;opacity:.65}
+.fit h4{font-size:21px;line-height:1.08;letter-spacing:-.025em}
+.fit .proofs{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px;border-top:2px dashed var(--line)}
+.fit .proofs button{font-size:13px;font-weight:700;border:1.5px solid var(--ink);border-radius:999px;padding:5px 11px;background:var(--c);text-align:left;transition:transform .2s var(--ease)}
+.fit .proofs button:hover{transform:translateY(-2px)}
+.ifstats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+@media(max-width:700px){.ifstats{grid-template-columns:1fr}}
+.ifstats div{background:var(--blue);color:#fff;border-radius:16px;padding:16px 18px}
+.ifstats b{display:block;font-size:clamp(32px,4vw,48px);line-height:1;letter-spacing:-.04em}
+.ifstats span{font-size:14px;opacity:.88}
+.ifnote{font-family:var(--mono);font-size:11.5px;opacity:.6;margin-top:10px}
+.tl{position:relative;height:112px;margin:26px 10px 14px}
+.tl-line{position:absolute;left:0;right:0;top:46px;height:6px;background:var(--line);border-radius:3px}
+.tl-wait{position:absolute;top:44px;height:10px;border-radius:5px;opacity:0;transition:left .5s var(--ease),width .5s var(--ease),opacity .3s}
+.tl-m{position:absolute;top:0;width:0;height:100%;transition:left .5s var(--ease)}
+.tl-m i{position:absolute;left:-9px;top:40px;width:18px;height:18px;border-radius:50%;border:3px solid var(--ink)}
+.tl-m span{position:absolute;left:0;transform:translateX(-50%);white-space:nowrap;font-family:var(--mono);font-size:11.5px;font-weight:600}
+.tl-m.a i{background:var(--orange)}.tl-m.a span{top:12px}
+.tl-m.b i{background:var(--blue)}.tl-m.b span{top:68px}
+.tl-ax{position:absolute;left:0;right:0;bottom:-10px;display:flex;justify-content:space-between;font-family:var(--mono);font-size:10.5px;opacity:.5}
+.pkalert{border-radius:12px;padding:12px 14px;background:var(--cream);font-size:14.5px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:22px}
+.pkalert.warn{background:#ffe1dc}.pkalert.ok{background:#d9f5e7}.pkalert.idle{background:#fff3c7}
+.pkalert .btn{padding:8px 14px;font-size:13.5px}
+.how{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:30px}
+.how>div{background:#fff;border:1.5px solid var(--line);border-left:7px solid var(--c);border-radius:14px;padding:16px 18px}
+.how small{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;opacity:.65}
+.how h4{font-size:20px;letter-spacing:-.02em;margin:4px 0 6px;line-height:1.1}
+.how p{font-size:15px;opacity:.82}
+
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
   html{scroll-behavior:auto}.reveal{opacity:1;transform:none}
@@ -416,12 +453,12 @@ footer b{color:var(--paper)}
 <nav class="top" id="nav" aria-label="Principal">
   <a class="logo" href="#topo">julia<i></i></a>
   <div class="links">
-    <a href="#historia">história</a>
-    <a href="#demos">caixas abertas</a>
-    <a href="#vibe">vibe coding</a>
+    <a href="#demos">provas</a>
     <a href="#prompts">prompts</a>
-    <a href="#deposito">depósito</a>
-    <a href="#contato">oi!</a>
+    <a href="#ifood">iFood</a>
+    <a href="#historia">história</a>
+    <a href="#deposito">projetos</a>
+    <a href="#contato">contato</a>
   </div>
   <button class="termbtn" id="openTerm" type="button" aria-label="Abrir terminal">&gt;_ terminal <kbd>T</kbd></button>
 </nav>
@@ -429,12 +466,12 @@ footer b{color:var(--paper)}
 <!-- ================= HERO ================= -->
 <header id="topo">
   <div class="wrap hero-head">
-    <h1>Oi! Sou engenheira de automação, e transformo problema bagunçado em <em>ferramenta que funciona</em>, com a IA como dupla.</h1>
+    <div><h1>Eu pego um problema de negócio e entrego um agente, uma automação ou uma ferramenta <em>rodando</em>, com a IA como dupla.</h1></div>
     <div class="modes">
       <div class="switch" role="group" aria-label="Escolha um modo">
         <span class="knob" id="knob"></span>
-        <button type="button" data-m="0" aria-pressed="true">🧠 estratégia</button>
-        <button type="button" data-m="1" aria-pressed="false">🛠️ builder</button>
+        <button type="button" data-m="0" aria-pressed="true">negócio</button>
+        <button type="button" data-m="1" aria-pressed="false">builder</button>
       </div>
       <p class="modetxt" id="modetxt"></p>
     </div>
@@ -452,33 +489,19 @@ footer b{color:var(--paper)}
 
 <div class="ticker" aria-hidden="true"><div class="tt" id="tt"></div></div>
 
-<!-- ================= HISTÓRIA ================= -->
-<section id="historia" class="pad">
-  <div class="wrap story-top reveal">
-    <div>
-      <span class="eyebrow" style="color:var(--red)">minha história</span>
-      <h2 class="big">Nunca fiquei<br>numa caixa só.</h2>
-      <p class="lead">Começa pelo agora e volta no tempo: dos agentes de IA à consultoria, da robótica na Itália ao carro a hidrogênio. Cada capítulo me deu uma ferramenta nova, e eu uso todas ao mesmo tempo. Arrasta pro lado.</p>
-    </div>
-    <div class="story-ctrl"><button type="button" id="sPrev" aria-label="Capítulo anterior">←</button><button type="button" id="sNext" aria-label="Próximo capítulo">→</button></div>
-  </div>
-  <div class="track" id="track"></div>
-  <div class="progress"><i id="prog"></i></div>
-</section>
-
 <!-- ================= DEMOS ================= -->
 <section id="demos" class="pad">
   <div class="wrap">
     <div class="reveal">
-      <span class="eyebrow" style="color:var(--blue)">caixas abertas</span>
+      <span class="eyebrow" style="color:var(--blue)">três provas</span>
       <h2 class="big">Não conto.<br>Mostro rodando.</h2>
-      <p class="lead">Três projetos reais, recriados aqui com dados fictícios pra você brincar. Os clientes ficam anônimos; a lógica é a mesma que está em produção.</p>
+      <p class="lead">Três problemas de negócio reais, recriados aqui com dados fictícios pra você brincar. Em cada um: a dor, a decisão que eu tomei e o que mudou. Os clientes ficam anônimos; a lógica é a mesma que está em produção.</p>
     </div>
 
     <!-- demo 1 -->
     <div class="demo reveal" id="demo-ml">
       <div class="dtext">
-        <span class="n">caixa 01 · machine learning</span>
+        <span class="n">caso 01 · machine learning</span>
         <h3>Você vs. o modelo.</h3>
         <p>Um time conferia à mão umas 10 mil fotos por semana, comprovando se o fornecedor expôs o produto como combinado. Em vez de mais gente olhando foto, treinei um modelo que sugere a decisão e aprende com cada clique do analista.</p>
         <p><b>Tenta você:</b> a regra é produto + preço + marca = aprovado. Sem produto = reprovado. Faltou algo = justificado.</p>
@@ -532,7 +555,7 @@ footer b{color:var(--paper)}
         </div>
       </div>
       <div class="dtext">
-        <span class="n">caixa 02 · agente de IA</span>
+        <span class="n">caso 02 · agente de IA</span>
         <h3>Conheça o Marco.</h3>
         <p>Um escritório de advocacia acompanhava diário oficial, agências, processos administrativos e judiciais. Quatro rotinas, todas à mão. O Marco é o agente que coleta, classifica, resume e entrega o boletim. E sabe quando chamar um humano.</p>
         <div class="qa">
@@ -546,7 +569,7 @@ footer b{color:var(--paper)}
     <!-- demo 3 -->
     <div class="demo reveal" id="demo-dados">
       <div class="dtext">
-        <span class="n">caixa 03 · dados + IA</span>
+        <span class="n">caso 03 · dados + IA</span>
         <h3>Três planilhas entram. Um ranking sai.</h3>
         <p>Uma rede de supermercados tinha cadastro, condições comerciais e preços em bases separadas, cruzadas no olho. Escrevi a especificação como prompt, gerei e iterei o código com a IA, e o resultado é um ranking de onde está o dinheiro.</p>
         <div class="qa">
@@ -570,36 +593,6 @@ footer b{color:var(--paper)}
   </div>
 </section>
 
-<!-- ================= VIBE CODING ================= -->
-<section id="vibe" class="pad">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow" style="color:var(--yellow)">como eu faço vibe coding</span>
-      <h2 class="big">Conversa, testa,<br>ajusta, entrega.</h2>
-      <p class="lead">Vibe coding pra mim não é pedir “faz um app” e torcer. É pensar como engenheira: sei o que quero, peço em partes pequenas, testo com dado real e só fico com o que funciona. Aperta play e vê um ciclo inteiro.</p>
-    </div>
-    <div class="vibe reveal">
-      <div>
-        <div class="chat" id="chat"></div>
-        <div class="vsteps" id="vsteps">
-          <button type="button" class="go" id="vplay">▶ play</button>
-          <button type="button" data-v="1" aria-pressed="false">v1</button>
-          <button type="button" data-v="2" aria-pressed="false">v2</button>
-          <button type="button" data-v="3" aria-pressed="false">v3</button>
-          <button type="button" data-v="4" aria-pressed="false">em uso</button>
-        </div>
-      </div>
-      <div class="preview" id="preview"></div>
-    </div>
-    <div class="method reveal">
-      <div><b>01</b><h4>Entendo a dor sem IA</h4><p>Antes de abrir o chat, mapeio o processo e defino o que é “pronto”.</p></div>
-      <div><b>02</b><h4>Escrevo a spec como prompt</h4><p>Papel, contexto, regras, formato de saída e critério de aceite.</p></div>
-      <div><b>03</b><h4>Itero em ciclos curtos</h4><p>Uma mudança por vez. Se quebrou, sei exatamente onde.</p></div>
-      <div><b>04</b><h4>Testo com dado real</h4><p>Humano no loop até a ferramenta merecer confiança.</p></div>
-    </div>
-  </div>
-</section>
-
 <!-- ================= PROMPTS ================= -->
 <section id="prompts" class="pad">
   <div class="wrap">
@@ -619,13 +612,91 @@ footer b{color:var(--paper)}
   </div>
 </section>
 
+<!-- ================= IFOOD ================= -->
+<section id="ifood" class="pad">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow" style="color:var(--red)">por que o iFood</span>
+      <h2 class="big">Eu conheço o iFood<br>do lado do balcão.</h2>
+      <p class="lead">Minha mãe tem um restaurante que vende pelo iFood, então eu vejo o problema de quem cozinha, e não só o de quem usa o app. Usar IA para resolver problema de negócio e construir automações, ferramentas e agentes é o que eu já faço, e é onde eu quero aprender e construir mais.</p>
+    </div>
+    <div class="fit reveal">
+      <div style="--c:#c9f2df"><small>o que eu entrego</small><h4>Usar IA para resolver problema de negócio</h4><div class="proofs" data-proofs><button type="button" data-s="classificador-fotos-ml">Classificador de fotos</button><button type="button" data-s="cruzamento-bases-preco">Cruzamento de bases</button><button type="button" data-s="portfolio-29-iniciativas">Portfólio de 29 iniciativas</button></div></div>
+      <div style="--c:#ffe9b8"><small>o que eu entrego</small><h4>Criar automações</h4><div class="proofs"><button type="button" data-s="boletim-diario-automatizado">Boletim diário</button><button type="button" data-s="monitor-processos-sei">Monitor de processos</button><button type="button" data-s="automacao-gestao-pedidos">Fluxo 20x mais rápido</button></div></div>
+      <div style="--c:#cfe6ff"><small>o que eu entrego</small><h4>Criar ferramentas</h4><div class="proofs"><button type="button" data-s="gerador-apresentacoes-ia">Gerador de apresentações</button><button type="button" data-s="atualizador-bases-streamlit">Atualizador de bases</button><button type="button" data-s="dashboards-executivos-html">Painéis em HTML</button></div></div>
+      <div style="--c:#e0d9ff"><small>o que eu entrego</small><h4>Criar agentes inteligentes</h4><div class="proofs"><button type="button" data-s="marco-agente-regulatorio">Marco, o agente</button><button type="button" data-s="biblioteca-de-prompts">Biblioteca de prompts</button></div></div>
+    </div>
+
+    <div class="demo flip reveal" id="ifood-ex" style="margin-top:90px">
+      <div class="panel">
+        <div class="ph"><b>Cozinha em horário de pico</b><span class="fake">premissas fictícias</span></div>
+        <div class="sim" style="margin-top:0;padding-top:0;border-top:0">
+          <div>
+            <label>Pedidos em preparo agora <span id="pkN">8</span><input type="range" id="pkNr" min="1" max="14" step="1" value="8"></label>
+            <label>Pratos que a cozinha entrega a cada 10 min <span id="pkC">4</span><input type="range" id="pkCr" min="2" max="10" step="1" value="4"></label>
+            <label>Tempo que o app considera <span id="pkE">20 min</span><input type="range" id="pkEr" min="10" max="45" step="1" value="20"></label>
+          </div>
+          <div class="simout"><small>tempo real do próximo pedido</small><b id="pkR">28 min</b><small id="pkD"></small></div>
+        </div>
+        <div class="tl" id="pkTl">
+          <div class="tl-line"></div><div class="tl-wait" id="pkW"></div>
+          <div class="tl-m a" id="pkA"><i></i><span>pedido pronto</span></div>
+          <div class="tl-m b" id="pkB"><i></i><span>motorista chega</span></div>
+          <div class="tl-ax"><span>0</span><span>15</span><span>30</span><span>45</span><span>60 min</span></div>
+        </div>
+        <div class="pkalert" id="pkAlert"></div>
+        <p class="ifnote">Premissa: 8 min para preparar um prato, mais a fila da cozinha. Só para ilustrar o raciocínio.</p>
+      </div>
+      <div class="dtext">
+        <span class="n">exercício de produto</span>
+        <h3>Pico de pedidos: o tempo estimado foge da cozinha.</h3>
+        <p>O iFood já usa modelos para estimar o tempo de preparo e organizar a entrega. Num horário de pico, a cozinha de um restaurante pequeno passa do tempo médio e o motorista chega antes do pedido. Eu vejo isso de perto.</p>
+        <p><b>Minha hipótese:</b> uma camada do lado do restaurante que lê os pedidos em preparo, estima o tempo real e avisa quando vale atualizar. Mexe nos controles ao lado e clica em atualizar.</p>
+        <div class="qa">
+          <div style="--c:var(--red)"><b>a dor</b>Motorista parado na porta e pedido esperando.</div>
+          <div style="--c:var(--blue)"><b>minha decisão</b>Começar pelo alerta simples, com quem cozinha decidindo. Automatizar a atualização só depois de confiar na estimativa.</div>
+          <div style="--c:var(--green)"><b>o que mudaria</b>Menos espera, comida mais quente e uma promessa de tempo mais honesta para o cliente.</div>
+        </div>
+        <p class="ifnote">É um exercício meu, com números fictícios. Não descreve o sistema interno do iFood.</p>
+      </div>
+    </div>
+
+    <div class="reveal" style="margin-top:90px">
+      <span class="eyebrow" style="color:var(--blue)">como eu trabalho</span>
+      <h3 class="mid">O jeito de construir que eu já pratico.</h3>
+    </div>
+    <div class="how reveal">
+      <div style="--c:var(--red)"><small>mentalidade de dono</small><h4>Vejo o processo manual e construo a ferramenta.</h4><p>Gerador de apresentações, monitor de processos, atualizador de bases e painéis nasceram assim.</p></div>
+      <div style="--c:var(--orange)"><small>falhe rápido e aprenda</small><h4>Versão simples, dado real, depois mais recurso.</h4><p>Meu painel acadêmico foi de uma lista a um painel com resumo em três versões antes de ser congelado.</p></div>
+      <div style="--c:var(--yellow)"><small>priorize 80/20 e entregue</small><h4>Primeiro o que gera valor, o agente vem depois.</h4><p>No boletim regulatório, entreguei a automação que coleta e envia antes de acoplar o agente de IA.</p></div>
+      <div style="--c:var(--green)"><small>ambidestria</small><h4>Estratégia e código na mesma pessoa.</h4><p>Priorizei um portfólio de 29 iniciativas digitais e também escrevi o código que cruza as bases de um cliente.</p></div>
+      <div style="--c:var(--violet)"><small>conflitos produtivos</small><h4>Feedback duro vira reestruturação.</h4><p>Quando o professor apontou que o projeto parecia dois sistemas separados, reorganizei o grupo em mecânica, elétrica e interface.</p></div>
+      <div style="--c:var(--sky)"><small>responsabilidade com IA</small><h4>Humano no loop até a ferramenta merecer confiança.</h4><p>Nos meus agentes, abaixo de 0,70 de confiança vai para revisão humana e dado sem origem não entra.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HISTÓRIA ================= -->
+<section id="historia" class="pad">
+  <div class="wrap story-top reveal">
+    <div>
+      <span class="eyebrow" style="color:var(--red)">de onde vem esse jeito</span>
+      <h2 class="big">Nunca fiquei<br>numa caixa só.</h2>
+      <p class="lead">Cresci transitando entre cidades e estados e aprendi cedo a me encaixar rápido. Cada capítulo depois acrescentou uma peça: ler sistemas, liderar sob risco, enxergar o negócio e, agora, construir com IA. Arrasta pro lado.</p>
+    </div>
+    <div class="story-ctrl"><button type="button" id="sPrev" aria-label="Capítulo anterior">←</button><button type="button" id="sNext" aria-label="Próximo capítulo">→</button></div>
+  </div>
+  <div class="track" id="track"></div>
+  <div class="progress"><i id="prog"></i></div>
+</section>
+
 <!-- ================= DEPÓSITO ================= -->
 <section id="deposito" class="pad">
   <div class="wrap">
     <div class="reveal">
-      <span class="eyebrow" style="color:var(--orange)">o depósito</span>
+      <span class="eyebrow" style="color:var(--orange)">projetos</span>
       <h2 class="big">Tudo que já<br>construí, num lugar só.</h2>
-      <p class="lead">Agentes, modelos, automações, painéis e engenharia de verdade, com robô e hidrogênio. Busca, filtra e abre qualquer caixa.</p>
+      <p class="lead">Agentes, modelos, automações, ferramentas e painéis, mais a engenharia de verdade, com robô e hidrogênio. Filtra por “Agentes e IA”, “Automação” ou “Machine learning” pra ir direto ao que importa. Abre qualquer caixa.</p>
     </div>
     <div class="ctrl">
       <label class="search"><span aria-hidden="true">⌕</span><input id="q" type="search" placeholder="busca: python, agente, hidrogênio…" aria-label="Buscar projetos"><kbd>/</kbd></label>
@@ -661,7 +732,7 @@ footer b{color:var(--paper)}
     <p style="margin-top:30px;opacity:.85">Lavras, MG · Engenharia de Controle e Automação, UFLA</p>
   </div>
 </section>
-<footer><div class="wrap"><span><b>Julia Duarte Rodrigues Pacheco</b> · feito com vibe coding, em dupla com IA</span><span>Clientes anonimizados · interfaces com dados fictícios · aperta <b>T</b></span></div></footer>
+<footer><div class="wrap"><span><b>Julia Duarte Rodrigues Pacheco</b> </span><span>Clientes anonimizados · interfaces com dados fictícios · aperta <b>T</b></span></div></footer>
 
 <!-- modal caixa -->
 <div class="scrim" id="scrim"></div>
@@ -704,6 +775,7 @@ var R=[
 {s:'pmo-orcamento-base-zero',n:'PMO de orçamento base zero',c:'Dados e produto',st:'Entregue',o:'Orçamento de custos do ano seguinte de um grupo educacional.',dor:'Orçamento bottom-up para confrontar com a diretriz top-down, com dados dispersos nas áreas.',est:'Atuei como PMO: cronograma, cobrança das áreas, validação da qualidade dos dados e preparação para o comitê executivo.',ia:null,res:'Orçamento consolidado e pronto para decisão da liderança.',stack:['PMO','Excel avançado','Gestão de stakeholders'],steps:['Cronograma e responsáveis','Consolidação por área','Validação da qualidade','Preparação para o comitê']},
 {s:'negociacao-fornecedores-ondas',n:'Negociação com fornecedores por ondas',c:'Dados e produto',st:'Em evolução',o:'Estrutura de negociação de uma rede varejista com fornecedores.',dor:'Bonificações pontuais sem recorrência amarrada em contrato.',est:'Estruturei as ondas, os lotes por concentração de valor e o grau de confiança por fornecedor, bandeira e família.',ia:'Tratamento e cruzamento das bases com código, apoiado por IA.',res:'Esforço concentrado nos fornecedores de maior representatividade.',stack:['Análise de dados','Excel avançado','Python','Priorização'],steps:['Análise da bonificação','Medida de recorrência','Lotes por prioridade','Piloto com comprador']},
 {s:'biblioteca-de-prompts',n:'Biblioteca de prompts como especificação',c:'Agentes e IA',st:'Em evolução',o:'Prompts reutilizáveis para classificação, agentes, código e auditoria.',dor:'Resultados irregulares com prompts informais.',est:'Trato cada prompt como especificação: papel, contexto, regras, saída e critérios de aceite.',ia:'Esquema JSON, abstenção e verificação final reduzem invenção de dados e tornam a saída validável.',res:'Prompts reutilizáveis entre casos.',stack:['Prompt Engineering','JSON','Few-shot','Guardrails'],steps:['Papel e contexto','Procedimento e regras','Formato de saída','Critérios de aceite'],demo:'#prompts'},
+{s:'exercicio-pico-entregas',n:'Exercício: alerta de pico para o restaurante',c:'Ferramentas',st:'Conceito',o:'Ideia de camada do lado do restaurante que estima o tempo real da cozinha em horário de pico e avisa quando vale atualizar o tempo prometido.',dor:'Em horário de pico, o tempo médio de preparo deixa de refletir a cozinha e o motorista chega antes do pedido.',est:'Parti de um problema que conheço de perto, no restaurante da minha mãe. Hipótese simples primeiro: um alerta, com a decisão na mão de quem cozinha.',ia:'Seria um modelo simples de previsão sobre os pedidos em preparo e o histórico do próprio restaurante.',res:'Menos espera na porta e uma promessa de tempo mais honesta. É um exercício com premissas fictícias e não descreve o sistema do iFood.',stack:['Produto','Previsão de demanda','Human-in-the-loop'],steps:['Ler os pedidos em preparo','Estimar o tempo real','Comparar com o tempo prometido','Alertar e deixar o restaurante decidir'],demo:'#ifood-ex'},
 {s:'painel-academico-html',n:'Painel acadêmico pessoal',c:'Dashboards',st:'Em evolução',o:'Painel em HTML que concentra a vida acadêmica.',dor:'Controle de faltas, notas e avaliações disperso.',est:'Defini o que acompanhar: faltas, notas obtidas e restantes, aulas do dia e próximas avaliações.',ia:'Página construída com LLM em HTML, CSS e JavaScript.',res:'Visão única do semestre.',stack:['Vibe coding','HTML, CSS e JavaScript'],steps:['Definição dos indicadores','Construção com LLM','Uso no semestre'],demo:'#vibe'},
 {s:'gui-reabilitacao-emg',n:'Interface para reabilitação robótica',c:'Engenharia',st:'Entregue',o:'Interface em Python que integra sinais EMG a um sistema robótico.',dor:'Visualizar sinais de sensores EMG para a interação entre usuário e robô.',est:'Atuei em ambiente de pesquisa multidisciplinar e internacional.',ia:null,res:'Solução desenvolvida e testada em ambiente de pesquisa.',stack:['Python','GUI','Sinais EMG','Processamento de sinais'],steps:['Aquisição dos sinais','Processamento','Visualização','Teste em pesquisa']},
 {s:'powertrain-hidrogenio',n:'Powertrain a hidrogênio e segurança',c:'Engenharia',st:'Entregue',o:'Veículo de competição movido a hidrogênio.',dor:'Integrar controle, eletrônica e powertrain com segurança.',est:'Liderei planejamento, prioridades e integração entre subsistemas, além da gestão de riscos.',ia:null,res:'Controle da célula a combustível e do motor elétrico, com detecção de vazamento e desligamento de emergência.',stack:['Sistemas de controle','Modelagem e simulação','Gestão de riscos'],steps:['Planejamento e prioridades','Modelagem e simulação','Controle','Segurança do sistema']},
@@ -718,19 +790,18 @@ var CATCOL={'Agentes e IA':'var(--violet)','Ferramentas':'var(--sky)','Automaç�
 var CRATES=[
  {s:'marco-agente-regulatorio',l:'Marco, o agente',bg:'#FF4A36'},
  {s:'classificador-fotos-ml',l:'10 mil fotos/semana',bg:'#FFD43B',light:1},
- {s:'automacao-gestao-pedidos',l:'20x mais rápido',bg:'#10166B'},
- {s:'cruzamento-bases-preco',l:'3 bases, 1 ranking',bg:'#FF8B1F'},
- {s:'powertrain-hidrogenio',l:'Carro a H₂',bg:'#1FBF7C'},
  {s:'gerador-apresentacoes-ia',l:'PPT no piloto automático',bg:'#FF86BE',light:1},
- {s:'portfolio-29-iniciativas',l:'29 ideias, 1 ordem',bg:'#FFFDF8',light:1},
- {s:'simulacao-hil',l:'Drone no loop',bg:'#8B6CFF'},
- {s:'biblioteca-de-prompts',l:'Prompt = spec',bg:'#9CCBFF',light:1}
+ {s:'cruzamento-bases-preco',l:'3 bases, 1 ranking',bg:'#FF8B1F'},
+ {s:'automacao-gestao-pedidos',l:'20x mais rápido',bg:'#10166B'},
+ {s:'biblioteca-de-prompts',l:'Prompt = spec',bg:'#9CCBFF',light:1},
+ {s:'dashboards-executivos-html',l:'Painéis com vibe coding',bg:'#1FBF7C'},
+ {s:'exercicio-pico-entregas',l:'Pico de entregas',bg:'#8B6CFF'}
 ];
 
 /* ============ MODOS ============ */
 var MODES=[
- {k:'modo estratégia',t:'Mapeio o processo, encontro os 20% que resolvem 80% e desenho a solução antes de escrever uma linha de código.'},
- {k:'modo builder',t:'Abro o editor, converso com a IA e entrego a ferramenta rodando: agente, modelo, automação ou painel.'}
+ {k:'modo negócio',t:'Entendo a dor de quem usa, mapeio o processo, escolho os 20% que resolvem 80% e defino como medir o resultado antes de abrir o editor.'},
+ {k:'modo builder',t:'Abro o editor, converso com a IA e entrego rodando: agente, modelo, automação ou painel, com humano no loop até merecer confiança.'}
 ];
 var mt=$('#modetxt'),knob=$('#knob'),mbtns=$$('.switch button');
 function setMode(i){
@@ -745,7 +816,7 @@ mbtns.forEach(function(b){b.addEventListener('click',function(){clearInterval(mo
 window.addEventListener('resize',function(){var i=mbtns[1].getAttribute('aria-pressed')==='true'?1:0;setMode(i)});
 
 /* ============ TICKER ============ */
-var TW=['agentes de IA','machine learning','vibe coding','Lean Six Sigma Black Belt','Python','hidrogênio','robótica','prompt engineering','Selenium','Streamlit','controle LQR','human-in-the-loop','dashboards','20x mais rápido'];
+var TW=['agentes de IA','machine learning','vibe coding','engenharia de prompt','human-in-the-loop','automação','Python','dashboards','Lean Six Sigma Black Belt','planejamento estratégico','20x mais rápido','10 mil fotos por semana'];
 var tt=TW.map(function(w){return '<span>'+esc(w)+'</span><i>✦</i>'}).join('');
 $('#tt').innerHTML=tt+tt;
 
@@ -845,12 +916,13 @@ inner.addEventListener('click',function(e){
 
 /* ============ HISTÓRIA ============ */
 var CH=[
- {n:'06',w:'consultoria + faculdade',h:'Construindo com IA',p:'Agentes que monitoram fontes oficiais, modelos que conferem milhares de fotos, automações 20x mais rápidas e painéis feitos em pares com a IA. Ao mesmo tempo, lidero o gêmeo digital de um drone (HIL) e toco meu TCC com uma plataforma robotizada.',k:['agentes de IA','machine learning','vibe coding'],c:'',now:1},
- {n:'05',w:'Peers Consulting',h:'Consultoria: estratégia com as mãos na massa',wide:1,p:'É onde vivo o lado business: entender o negócio do cliente, achar onde está o valor e fazer o plano sair do papel, com prazo, dono e indicador. Foi aqui que virei Black Belt em Lean Six Sigma.',l:['Planejamento estratégico com iniciativas, KPIs e governança','PMO de orçamento base zero para um grupo educacional','Portfólio de 29 produtos digitais priorizado com business cases','Negociação com fornecedores de uma rede varejista, em ondas','Fluxo de pedidos com tempo de execução 20x menor'],k:['planejamento estratégico','PMO','business cases','Lean Six Sigma'],c:'var(--orange)'},
- {n:'04',w:'Modena e Reggio Emilia, Itália',h:'Robótica do outro lado do oceano',p:'Estudei Mecatrônica na Università di Modena e Reggio Emilia e, no ARS Control, construí uma interface em Python que integra sinais EMG a um sistema de reabilitação robótica.',k:['inglês C2','pesquisa internacional','GUI em Python'],c:'var(--yellow)'},
- {n:'03',w:'mai 2023 a nov 2024',h:'Um carro movido a hidrogênio',p:'Na Hybrid Formula SAE, liderei o powertrain a hidrogênio: controle da célula a combustível e do motor, detecção de vazamento e desligamento de emergência.',k:['liderança','gestão de riscos','integração'],c:'var(--green)'},
- {n:'02',w:'UFLA · pesquisa',h:'Iniciação científica',p:'Compósitos poliméricos com nanopartículas de seleneto de cobre. Aprendi a ter paciência com o método e a não confiar em resultado sem evidência.',k:['método científico','rigor com dado'],c:'var(--pink)'},
- {n:'01',w:'Lavras, MG · UFLA',h:'Engenharia de Controle e Automação',p:'Escolhi o curso que olha pra tudo como um sistema: entrada, processo, saída e realimentação. Até hoje é assim que eu leio qualquer problema.',k:['sistemas de controle','modelagem','Python'],c:'var(--sky)'}
+ {n:'01',w:'a vida inteira',h:'Chegar num lugar novo e se encaixar',p:'Cresci transitando entre cidades e estados, entre rotinas e escolas diferentes. Aprendi cedo a ler um ambiente novo, entender como ele funciona e me encaixar rápido. Até hoje é o meu primeiro movimento num projeto novo.',k:['adaptabilidade','leitura de contexto','inquietude'],c:'var(--sky)'},
+ {n:'02',w:'Lavras, MG · UFLA',h:'Aprendi a ler tudo como sistema',p:'Escolhi o curso que olha pra tudo como um sistema: entrada, processo, saída e realimentação. Até hoje é assim que eu leio qualquer problema.',k:['sistemas de controle','modelagem','Python'],c:'var(--yellow)'},
+ {n:'03',w:'UFLA · pesquisa',h:'Aprendi a não confiar em resultado sem evidência',p:'Na iniciação científica, com compósitos poliméricos e nanopartículas de seleneto de cobre, aprendi a ter paciência com o método. É de lá que vem o meu cuidado de nunca inventar dado.',k:['método científico','rigor com dado'],c:'var(--pink)'},
+ {n:'04',w:'Modena e Reggio Emilia, Itália',h:'Pesquisa e inglês do outro lado do oceano',p:'Estudei Mecatrônica na Università di Modena e Reggio Emilia e, no ARS Control, construí uma interface em Python que integra sinais EMG a um sistema de reabilitação robótica.',k:['inglês C2','pesquisa internacional','GUI em Python'],c:'var(--orange)'},
+ {n:'05',w:'mai 2023 a nov 2024',h:'Liderar sob risco, com um carro a hidrogênio',p:'Na Hybrid Formula SAE, liderei o powertrain a hidrogênio: controle da célula a combustível e do motor, detecção de vazamento e desligamento de emergência.',k:['liderança','gestão de riscos','integração'],c:'var(--green)'},
+ {n:'06',w:'Peers Consulting',h:'Aprendi a enxergar o negócio',wide:1,p:'É onde vivo o lado business: entender o negócio do cliente, achar onde está o valor e fazer o plano sair do papel, com prazo, dono e indicador. Foi aqui que virei Black Belt em Lean Six Sigma.',l:['Planejamento estratégico com iniciativas, KPIs e governança','PMO de orçamento base zero para um grupo educacional','Portfólio de 29 produtos digitais priorizado com business cases','Negociação com fornecedores de uma rede varejista, em ondas','Fluxo de pedidos com tempo de execução 20x menor'],k:['planejamento estratégico','PMO','business cases','Lean Six Sigma'],c:'var(--violet)'},
+ {n:'07',w:'consultoria + faculdade',h:'Juntei tudo e comecei a construir com IA',p:'Agentes que monitoram fontes oficiais, um modelo que confere milhares de fotos, automações 20x mais rápidas e painéis feitos em dupla com a IA. Em paralelo, lidero o gêmeo digital de um drone (HIL) e toco meu TCC com uma plataforma robotizada.',k:['agentes de IA','machine learning','vibe coding'],c:'',now:1}
 ];
 var track=$('#track');
 track.innerHTML=CH.map(function(c){
@@ -907,7 +979,7 @@ function decide(v){
   $('#sRounds').textContent=sc.n;$('#sYou').textContent=sc.you;$('#sAgree').textContent=sc.agree;
   var why=!cur.p?'não tem produto na gôndola':(cur.truth==='aprovado'?'produto, preço e marca aparecem':'tem produto, mas falta '+(!cur.pr&&!cur.br?'preço e marca':(!cur.pr?'o preço':'a marca')));
   var low=cur.conf<.7;
-  var msg='<b>'+(you?'Acertou! 🎯':'Quase.')+'</b>Pela regra seria <b style="display:inline">'+LBL[cur.truth]+'</b> ('+why+'). ';
+  var msg='<b>'+(you?'Acertou!':'Quase.')+'</b>Pela regra seria <b style="display:inline">'+LBL[cur.truth]+'</b> ('+why+'). ';
   if(low)msg+='O modelo ficou inseguro ('+Math.round(cur.conf*100)+'%), então nesse caso ele nem sugere: manda direto pra você. ';
   else if(cur.guess!==cur.truth)msg+='O modelo errou aqui. Sua correção vira exemplo de treino na próxima rodada. ';
   else msg+='O modelo concordou com '+Math.round(cur.conf*100)+'% de confiança. ';
@@ -980,54 +1052,6 @@ function runData(){
   })();
 }
 $('#runData').addEventListener('click',runData);
-
-/* ============ VIBE CODING ============ */
-var MATS=[['Controle II',4,8],['Robótica',6,8],['Sistemas Embarcados',2,8],['Eletrônica de Potência',7,8]];
-var CONVO=[
- {v:1,me:'Quero uma página simples que mostre quantas faltas eu já tenho em cada matéria e quantas ainda posso ter.',ai:'Feito. <b>v1</b>: lista com faltas por matéria, lendo de um array que você edita.'},
- {v:2,me:'Funciona! Agora transforma em barras: quanto já usei do limite. Pinta de vermelho quando passar de 75%.',ai:'Pronto. <b>v2</b>: barra de progresso por matéria, cor muda em 50% e em 75%.'},
- {v:3,me:'Coloca no topo um resumo: a aula de hoje e a próxima prova. Resumo antes do detalhe.',ai:'Feito. <b>v3</b>: cabeçalho com aula do dia e próxima avaliação; barras logo abaixo.'},
- {v:4,me:'Testei com o meu semestre de verdade por uma semana. Ficou. Pode congelar essa versão.',ai:'<b>✓ publicado.</b> Próximas ideias vão pro backlog, não pra essa versão.'}
-];
-var chat=$('#chat'),pv=$('#preview'),vbtns=$$('#vsteps [data-v]'),vstate=0,vplaying=false;
-function renderPV(v){
-  var head='<div class="bar0"><i></i><i></i><i></i><span>'+(v?(v<4?'v'+v:'v3 · em uso'):'vazio')+'</span></div>';
-  var body='';
-  if(!v)body='<div style="height:380px;display:grid;place-items:center;opacity:.45;text-align:center">A tela aparece aqui<br>conforme a conversa avança.</div>';
-  else if(v===1)body='<div class="pv pv1"><h3 style="font-family:Times New Roman,serif;font-weight:700;margin-bottom:8px">Minhas faltas</h3><ul>'+MATS.map(function(m){return '<li>'+m[0]+': '+m[1]+' faltas (pode ter mais '+(m[2]-m[1])+')</li>'}).join('')+'</ul></div>';
-  else{
-    var sum=v>=3?'<div class="pv-sum"><div><small>hoje</small><b>Robótica · 14h</b></div><div><small>próxima prova</small><b>Controle II · em 5 dias</b></div></div>':'';
-    body='<div class="pv">'+sum+'<h4 style="font-size:18px;letter-spacing:-.02em;margin-bottom:6px">Faltas no semestre</h4>'+MATS.map(function(m){var p=m[1]/m[2],c=p>.75?'var(--red)':(p>=.5?'var(--orange)':'var(--green)');return '<div class="mat"><span>'+m[0]+'</span><span class="t"><i style="width:'+(p*100)+'%;background:'+c+'"></i></span><span class="v">'+m[1]+'/'+m[2]+'</span></div>'}).join('')+'</div>'+(v===4?'<div class="stamp-ok">EM USO ✓</div>':'');
-  }
-  pv.innerHTML=head+body;
-}
-function showUpTo(v,animate){
-  vstate=v;vbtns.forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.v===v)});
-  chat.innerHTML='<div class="msg note">reconstituição ilustrativa do meu painel acadêmico · dados fictícios</div>';
-  CONVO.filter(function(c){return c.v<=v}).forEach(function(c){
-    chat.insertAdjacentHTML('beforeend','<div class="msg me">'+esc(c.me)+'</div><div class="msg ai">'+c.ai+'</div>');chat.scrollTop=chat.scrollHeight;
-  });
-  renderPV(v);
-}
-function play(){
-  if(vplaying)return;vplaying=true;$('#vplay').textContent='… rodando';
-  chat.innerHTML='<div class="msg note">reconstituição ilustrativa do meu painel acadêmico · dados fictícios</div>';renderPV(0);
-  var i=0;
-  (function nx(){
-    if(i>=CONVO.length){vplaying=false;$('#vplay').textContent='↻ de novo';return}
-    var c=CONVO[i++];
-    chat.insertAdjacentHTML('beforeend','<div class="msg me">'+esc(c.me)+'</div>');chat.scrollTop=chat.scrollHeight;
-    setTimeout(function(){
-      chat.insertAdjacentHTML('beforeend','<div class="typing"><i></i><i></i><i></i></div>');chat.scrollTop=chat.scrollHeight;
-      setTimeout(function(){var t=chat.querySelector('.typing');if(t)t.remove();chat.insertAdjacentHTML('beforeend','<div class="msg ai">'+c.ai+'</div>');chat.scrollTop=chat.scrollHeight;renderPV(c.v);vbtns.forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.v===c.v)});setTimeout(nx,T(1500))},T(1100));
-    },T(600));
-  })();
-}
-$('#vplay').addEventListener('click',play);
-vbtns.forEach(function(b){b.addEventListener('click',function(){if(!vplaying)showUpTo(+b.dataset.v)})});
-showUpTo(0);
-var vio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&vstate===0&&!vplaying){play();vio.disconnect()}})},{threshold:.45});
-vio.observe($('#chat'));
 
 /* ============ PROMPTS ============ */
 var WHY={
@@ -1206,7 +1230,7 @@ function drawPrompt(){
   var p=PROMPTS[pi];$('#pname').textContent=p.n;$('#pdesc').textContent=p.d;$('#pcopy').textContent='copiar prompt';
   $('#lazy').innerHTML='<span class="lbl">✕ versão preguiçosa</span><q>'+esc(p.lazy)+'</q><ul>'+p.bad.map(function(b){return '<li>'+esc(b)+'</li>'}).join('')+'</ul><div class="vs-arrow">→ <b>versão de engenheira:</b> '+parse(p.t).length+' blocos, cada um resolvendo um desses problemas. Clica neles.</div>';
   var bl=parse(p.t);
-  blocksEl.innerHTML=bl.map(function(b,i){var w=WHY[b.tag]||['#eee','Bloco de estrutura.'];return '<button type="button" class="blk'+(i===0?' open':'')+'" style="--c:'+w[0]+'"><span class="bt"><code>&lt;'+b.tag+'&gt;</code><i>'+(i===0?'fechar −':'por que isso? ＋')+'</i></span><pre>'+esc(b.body)+'</pre><span class="why">💡 '+esc(w[1])+'</span></button>'}).join('');
+  blocksEl.innerHTML=bl.map(function(b,i){var w=WHY[b.tag]||['#eee','Bloco de estrutura.'];return '<button type="button" class="blk'+(i===0?' open':'')+'" style="--c:'+w[0]+'"><span class="bt"><code>&lt;'+b.tag+'&gt;</code><i>'+(i===0?'fechar −':'por que isso? ＋')+'</i></span><pre>'+esc(b.body)+'</pre><span class="why">'+esc(w[1])+'</span></button>'}).join('');
 }
 ptabs.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;pi=+b.dataset.i;drawPrompt()});
 blocksEl.addEventListener('click',function(e){var b=e.target.closest('.blk');if(!b)return;b.classList.toggle('open');var i=b.querySelector('.bt i');i.textContent=b.classList.contains('open')?'fechar −':'por que isso? ＋'});
@@ -1230,11 +1254,11 @@ drawCats();drawShelf();
 
 /* ============ FORA DA CAIXA ============ */
 var FACTS=[
- {e:'🌍',f:'Amo viajar. E voltar com histórias.',b:'Já passei um mês fazendo voluntariado na Albânia. E estudei Mecatrônica em Modena, na Itália. Mala pronta é meu estado natural.',c:'var(--sky)'},
- {e:'🐶',f:'Tenho 5 cachorros. E 1 gato.',b:'Seis pets no total. Coordenar essa turma também conta como gestão de stakeholders.',c:'var(--yellow)'},
- {e:'🗣️',f:'Falo inglês. E tô aprendendo mais duas.',b:'Inglês fluente (C2). Faço aula de italiano e de espanhol, as duas em desenvolvimento. Ciao e hola já saem sem esforço.',c:'#c9f2df'},
- {e:'🥋',f:'Sou faixa preta.',b:'Em Lean Six Sigma. Black Belt. Desperdício em processo não passa por mim.',c:'var(--orange)'},
- {e:'⌨️',f:'Esse site tem um segredo.',b:'Aperta T em qualquer lugar e digita help. Ou clica no botão de terminal lá em cima.',c:'#ffd3cd'}
+ {e:'01',f:'Cresci viajando.',b:'Já passei um mês fazendo voluntariado na Albânia e estudei Mecatrônica em Modena, na Itália. Chegar num lugar novo é o meu estado natural.',c:'var(--sky)'},
+ {e:'02',f:'Tenho 5 cachorros e 1 gato.',b:'Seis pets no total. Coordenar essa turma também conta como gestão de stakeholders.',c:'var(--yellow)'},
+ {e:'03',f:'Falo inglês e tô aprendendo mais duas.',b:'Inglês fluente (C2). Faço aula de italiano e de espanhol, as duas em desenvolvimento.',c:'#c9f2df'},
+ {e:'04',f:'Sou faixa preta.',b:'Em Lean Six Sigma. Black Belt. Desperdício em processo não passa por mim.',c:'var(--orange)'},
+ {e:'05',f:'Esse site tem um segredo.',b:'Aperta T em qualquer lugar e digita help. Ou clica no botão de terminal lá em cima.',c:'#ffd3cd'}
 ];
 $('#facts').innerHTML=FACTS.map(function(f){return '<button type="button" class="fact" style="--c:'+f.c+'" aria-label="Virar carta: '+esc(f.f)+'"><span class="fi"><span class="ff"><span class="em">'+f.e+'</span><b>'+esc(f.f)+'</b><small>clica pra virar ↻</small></span><span class="fb"><small>a verdade é que…</small>'+esc(f.b)+'</span></span></button>'}).join('');
 $('#facts').addEventListener('click',function(e){var b=e.target.closest('.fact');if(b)b.classList.toggle('on')});
@@ -1246,8 +1270,9 @@ $('#copyMail').addEventListener('click',function(){var b=this;(navigator.clipboa
 var term=$('#term'),tout=$('#tout'),tin=$('#tin');
 function P(h){tout.insertAdjacentHTML('beforeend',h+'\n');tout.scrollTop=tout.scrollHeight}
 var CMDS={
- help:function(){P('<span class="y">comandos:</span>\n  sobre       quem é a julia\n  projetos    lista as caixas\n  abrir N     abre a caixa N (ex: abrir 1)\n  stack       ferramentas do dia a dia\n  marco       roda o agente\n  contato     como falar comigo\n  cafe        ☕\n  clear       limpa\n  exit        fecha')},
- sobre:function(){P('Julia Duarte. Engenheira de Controle e Automação (UFLA, dez/2027),\nconsultora de estratégia e construtora de coisas com IA.\nAmbidestra: metade estratégia, metade builder.\nAma viajar, fala inglês, estuda italiano e espanhol\ne tem 5 cachorros e 1 gato.')},
+ help:function(){P('<span class="y">comandos:</span>\n  sobre       quem é a julia\n  ifood       por que o iFood\n  projetos    lista as caixas\n  abrir N     abre a caixa N (ex: abrir 1)\n  stack       ferramentas do dia a dia\n  marco       roda o agente\n  contato     como falar comigo\n  cafe        ☕\n  clear       limpa\n  exit        fecha')},
+ sobre:function(){P('Julia Duarte. Engenharia de Controle e Automação (UFLA, dez/2027),\nconsultora de estratégia e construtora de coisas com IA.\nAmbidestra: metade negócio, metade builder.\n')},
+ ifood:function(){P('<span class="p">› levando você até o iFood…</span>');setTimeout(function(){closeTerm();document.getElementById('ifood').scrollIntoView({behavior:reduce?'auto':'smooth'})},T(500))},
  projetos:function(){P(R.map(function(r,i){return '  <span class="p">'+String(i+1).padStart(2,'0')+'</span> '+esc(r.s)}).join('\n')+'\n<span class="y">dica:</span> abrir 1')},
  stack:function(){P('Python · Streamlit · Selenium · LLMs (Claude) · HTML/CSS/JS\nMetabase · Excel avançado · Git · Lean Six Sigma · DMAIC · controle')},
  contato:function(){P('juliadrpacheco@gmail.com\nlinkedin.com/in/julia-duarte-5a3a32286')},
@@ -1255,7 +1280,7 @@ var CMDS={
  marco:function(){P('<span class="p">› levando você até o Marco…</span>');setTimeout(function(){closeTerm();document.getElementById('demo-marco').scrollIntoView({behavior:reduce?'auto':'smooth'});setTimeout(runMarco,T(900))},T(500))},
  clear:function(){tout.innerHTML=''},
  exit:function(){closeTerm()},
- sudo:function(){P('<span class="r">permissão negada.</span> brincadeira. manda um e-mail que eu respondo 😄')},
+ sudo:function(){P('<span class="r">permissão negada.</span> brincadeira. manda um e-mail que eu respondo.')},
  ls:function(){CMDS.projetos()}
 };
 function run(cmd){
@@ -1270,6 +1295,37 @@ function closeTerm(){term.classList.remove('on')}
 $('#openTerm').addEventListener('click',function(){term.classList.contains('on')?closeTerm():openTerm()});
 $('#closeTerm').addEventListener('click',closeTerm);
 $('#tform').addEventListener('submit',function(e){e.preventDefault();var v=tin.value;tin.value='';run(v)});
+
+
+/* ============ IFOOD: provas clicáveis + exercício de pico ============ */
+$$('.fit .proofs').forEach(function(box){box.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!BY[b.dataset.s])return;openBox(BY[b.dataset.s],null,b)})});
+(function(){
+  var rN=$('#pkNr'),rC=$('#pkCr'),rE=$('#pkEr'),W=$('#pkW'),A=$('#pkA'),B=$('#pkB'),AL=$('#pkAlert');
+  function pct(m){return Math.max(2,Math.min(98,m/60*100))}
+  function draw(){
+    var n=+rN.value,c=+rC.value,E=+rE.value;
+    var real=Math.round(8+n/c*10),diff=real-E;
+    $('#pkN').textContent=n;$('#pkC').textContent=c;$('#pkE').textContent=E+' min';$('#pkR').textContent=real+' min';
+    A.style.left=pct(real)+'%';B.style.left=pct(E)+'%';
+    var lo=Math.min(pct(real),pct(E)),hi=Math.max(pct(real),pct(E));
+    W.style.left=lo+'%';W.style.width=(hi-lo)+'%';
+    var d=$('#pkD'),cls,html;
+    if(diff>=3){
+      W.style.background='var(--red)';W.style.opacity=.9;d.textContent='O app promete '+E+' min. O motorista chega e espera cerca de '+diff+' min na porta.';
+      cls='warn';html='<span><b>Alerta ao restaurante.</b> A cozinha está em ~'+real+' min e o app considera '+E+'. Atualizar o tempo?</span><button type="button" class="btn" id="pkApply">Atualizar para '+real+' min</button>';
+    }else if(diff<=-3){
+      W.style.background='var(--orange)';W.style.opacity=.9;d.textContent='O pedido fica pronto cerca de '+(-diff)+' min antes do motorista e esfria no balcão.';
+      cls='idle';html='<span><b>Cozinha folgada.</b> Dá para prometer menos tempo, em torno de '+real+' min.</span><button type="button" class="btn" id="pkApply">Atualizar para '+real+' min</button>';
+    }else{
+      W.style.opacity=0;d.textContent='O tempo do app bate com o ritmo da cozinha.';
+      cls='ok';html='<span><b>Tudo alinhado.</b> Sem alerta nesse cenário.</span>';
+    }
+    AL.className='pkalert '+cls;AL.innerHTML=html;
+    var ap=$('#pkApply');if(ap)ap.addEventListener('click',function(){rE.value=Math.max(10,Math.min(45,real));draw()});
+  }
+  [rN,rC,rE].forEach(function(r){r.addEventListener('input',draw)});
+  draw();
+})();
 
 /* ============ TECLADO ============ */
 document.addEventListener('keydown',function(e){
